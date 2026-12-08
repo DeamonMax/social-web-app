@@ -1,7 +1,7 @@
 {
-  "name": "social-web-app",
+  "name": "notifyhub",
   "version": "1.0.0",
-  "description": "Social web application",
+  "description": "Real-time notification service",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
